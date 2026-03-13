@@ -1,0 +1,5 @@
+vendor/
+resources/.env
+resources/config.php
+ 
+ public/webhook.php

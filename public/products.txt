@@ -1,0 +1,86 @@
+Stripe\LineItem Object
+(
+    [id] => li_1TA5zACfsxPZHke3AxAUDyGI
+    [object] => item
+    [adjustable_quantity] => 
+    [amount_discount] => 0
+    [amount_subtotal] => 3000
+    [amount_tax] => 0
+    [amount_total] => 3000
+    [currency] => usd
+    [description] => myproduct
+    [metadata] => Stripe\StripeObject Object
+        (
+        )
+
+    [price] => Stripe\Price Object
+        (
+            [id] => price_1TA5zACfsxPZHke3nR3aRZis
+            [object] => price
+            [active] => 1
+            [billing_scheme] => per_unit
+            [created] => 1773309416
+            [currency] => usd
+            [custom_unit_amount] => 
+            [livemode] => 
+            [lookup_key] => 
+            [metadata] => Stripe\StripeObject Object
+                (
+                )
+
+            [nickname] => 
+            [product] => prod_U8MivvmOhT7o9q
+            [recurring] => 
+            [tax_behavior] => unspecified
+            [tiers_mode] => 
+            [transform_quantity] => 
+            [type] => one_time
+            [unit_amount] => 1500
+            [unit_amount_decimal] => 1500
+        )
+
+    [quantity] => 2
+)
+Stripe\LineItem Object
+(
+    [id] => li_1TA5zqCfsxPZHke3tu06zAeR
+    [object] => item
+    [adjustable_quantity] => 
+    [amount_discount] => 0
+    [amount_subtotal] => 3000
+    [amount_tax] => 0
+    [amount_total] => 3000
+    [currency] => usd
+    [description] => myproduct
+    [metadata] => Stripe\StripeObject Object
+        (
+        )
+
+    [price] => Stripe\Price Object
+        (
+            [id] => price_1TA5zpCfsxPZHke3pv0le3bh
+            [object] => price
+            [active] => 1
+            [billing_scheme] => per_unit
+            [created] => 1773309457
+            [currency] => usd
+            [custom_unit_amount] => 
+            [livemode] => 
+            [lookup_key] => 
+            [metadata] => Stripe\StripeObject Object
+                (
+                )
+
+            [nickname] => 
+            [product] => prod_U8MjIcl0kibJAz
+            [recurring] => 
+            [tax_behavior] => unspecified
+            [tiers_mode] => 
+            [transform_quantity] => 
+            [type] => one_time
+            [unit_amount] => 1500
+            [unit_amount_decimal] => 1500
+        )
+
+    [quantity] => 2
+)

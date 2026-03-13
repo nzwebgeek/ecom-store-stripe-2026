@@ -1,0 +1,9 @@
+product.created
+price.created
+charge.succeeded
+payment_intent.succeeded
+payment_intent.created
+checkout.session.completed
+charge.succeeded
+payment_intent.succeeded
+payment_intent.created
